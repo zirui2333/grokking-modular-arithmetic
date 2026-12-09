@@ -38,7 +38,6 @@ When small Transformers are trained on algorithmic tasks with decoupled weight d
 │   └── plot_step1.py            # Phase transition curves & 1D/2D Fourier spectrum visualizations
 └── outputs/                     # Generated logs, checkpoints, JSON summaries, and high-DPI plots
 ```
-````
 
 ---
 
@@ -135,5 +134,4 @@ Each variation directory (`outputs/<variation_name>/`) contains:
 - `step1_grokking_curves.png` & `step1_fourier_spectrum.png` — Phase transition dynamics and 1D/2D Fourier spectrum visualizations.
 - `outputs/variation_comparison/` — Cross-variation comparison tables (`comparison_summary.csv/json`) and multi-variation plots (`comparison_grokking_and_wnorm.png`, `comparison_slingshot_stability.png`, `comparison_fourier_sparsity.png`).
 
-```
 
