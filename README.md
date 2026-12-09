@@ -1,4 +1,3 @@
-````markdown
 # Mechanistic & Optimization Dynamics of Grokking in Modular Arithmetic
 
 A reproducible PyTorch research codebase investigating delayed generalization (**grokking**), post-transition **slingshot instabilities**, and **Fourier circuit formation** in single-layer decoder-only Transformers trained on modular addition $(a + b) \bmod 97$.
@@ -138,4 +137,3 @@ Each variation directory (`outputs/<variation_name>/`) contains:
 
 ```
 
-```
