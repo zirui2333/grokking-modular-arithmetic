@@ -1,0 +1,16 @@
+{
+  "steps_to_99_train": 100,
+  "steps_to_95_val": 2100,
+  "steps_to_95_test": 2100,
+  "final_train_acc": 1.0,
+  "final_val_acc": 1.0,
+  "final_test_acc": 1.0,
+  "final_train_loss": 3.5845059755956754e-06,
+  "final_val_loss": 7.82887036621105e-06,
+  "final_test_loss": 8.066491318459157e-06,
+  "peak_weight_norm": 36.290368266173815,
+  "final_weight_norm": 33.785014726709484,
+  "total_steps": 25000,
+  "elapsed_sec": 255.3441006359999,
+  "seed": 456
+}

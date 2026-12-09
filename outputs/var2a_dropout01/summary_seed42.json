@@ -1,0 +1,21 @@
+{
+  "steps_to_99_train": 100,
+  "steps_to_95_val": 800,
+  "steps_to_95_test": 800,
+  "final_train_acc": 1.0,
+  "final_val_acc": 0.9968820810317993,
+  "final_test_acc": 0.9940493106842041,
+  "final_train_loss": 0.001035115565173328,
+  "final_ce_loss": 0.001035115565173328,
+  "final_act_l2_loss": 0.0,
+  "final_val_loss": 0.016384514048695564,
+  "final_test_loss": 0.020701617002487183,
+  "peak_weight_norm": 27.58096299514176,
+  "final_weight_norm": 25.827978405996454,
+  "max_post_grok_grad_norm": 2.1981248416048063,
+  "slingshot_count": 0,
+  "min_post_grok_val_acc": 0.9810090661048889,
+  "total_steps": 25000,
+  "elapsed_sec": 142.98092830400003,
+  "seed": 42
+}

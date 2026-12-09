@@ -1,0 +1,46 @@
+{
+  "total_params": 223616,
+  "trainable_params": 223616,
+  "n_train": 2352,
+  "n_val": 3528,
+  "n_test": 3529,
+  "p": 97,
+  "gpu_name": "NVIDIA A100-SXM4-40GB",
+  "peak_vram_mb": 171.949568,
+  "total_wall_clock_sec": 434.01178505000007,
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "interventions": [
+    "activation_l2_weight=0.001"
+  ],
+  "hyperparameters": {
+    "p": 97,
+    "operation": "add",
+    "train_frac": 0.25,
+    "n_layers": 1,
+    "d_model": 128,
+    "n_heads": 4,
+    "d_mlp": 512,
+    "activation": "relu",
+    "use_layernorm": true,
+    "dropout": 0.0,
+    "lr": 0.001,
+    "weight_decay": 1.0,
+    "beta1": 0.9,
+    "beta2": 0.98,
+    "warmup_steps": 10,
+    "steps": 25000,
+    "log_every": 50,
+    "checkpoint_every": 2500,
+    "activation_l2_weight": 0.001,
+    "use_sam": false,
+    "sam_rho": 0.05
+  },
+  "plots": {
+    "grokking_curves": "outputs/var2b_act_l2/step1_grokking_curves.png",
+    "fourier_spectrum": "outputs/var2b_act_l2/step1_fourier_spectrum.png"
+  }
+}

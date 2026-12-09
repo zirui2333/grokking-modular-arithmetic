@@ -1,0 +1,186 @@
+{
+  "n_seeds": 1,
+  "aggregate": {
+    "steps_to_99_train": {
+      "mean": 100.0,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "steps_to_95_val": {
+      "mean": null,
+      "std": null,
+      "n_reached": 0,
+      "n_total": 1
+    },
+    "steps_to_95_test": {
+      "mean": null,
+      "std": null,
+      "n_reached": 0,
+      "n_total": 1
+    },
+    "final_train_acc": {
+      "mean": 1.0,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "final_val_acc": {
+      "mean": 0.22675737738609314,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "final_test_acc": {
+      "mean": 0.1972230076789856,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "final_train_loss": {
+      "mean": 0.0293643269687891,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "final_ce_loss": {
+      "mean": 0.0293643269687891,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "final_act_l2_loss": {
+      "mean": 0.0,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "final_val_loss": {
+      "mean": 5.096451282501221,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "final_test_loss": {
+      "mean": 5.2438883781433105,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "peak_weight_norm": {
+      "mean": 23.66831013837556,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "final_weight_norm": {
+      "mean": 23.489168608553392,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "max_post_grok_grad_norm": {
+      "mean": null,
+      "std": null,
+      "n_reached": 0,
+      "n_total": 1
+    },
+    "slingshot_count": {
+      "mean": null,
+      "std": null,
+      "n_reached": 0,
+      "n_total": 1
+    },
+    "min_post_grok_val_acc": {
+      "mean": null,
+      "std": null,
+      "n_reached": 0,
+      "n_total": 1
+    },
+    "elapsed_sec": {
+      "mean": 2.440741332000016,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "fourier_memorized_top5_energy_ratio_1d": {
+      "mean": 0.13827139726056492,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "fourier_memorized_gini_1d": {
+      "mean": 0.08169008271995315,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "fourier_memorized_top5_energy_ratio_2d": {
+      "mean": 0.0521026093074324,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "fourier_memorized_gini_2d": {
+      "mean": 0.7659782751198105,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "fourier_final_top5_energy_ratio_1d": {
+      "mean": 0.14424742836569016,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "fourier_final_gini_1d": {
+      "mean": 0.09355210747941811,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "fourier_final_top5_energy_ratio_2d": {
+      "mean": 0.059786549706077295,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    },
+    "fourier_final_gini_2d": {
+      "mean": 0.7792206803498745,
+      "std": 0.0,
+      "n_reached": 1,
+      "n_total": 1
+    }
+  },
+  "per_seed": [
+    {
+      "steps_to_99_train": 100,
+      "steps_to_95_val": null,
+      "steps_to_95_test": null,
+      "final_train_acc": 1.0,
+      "final_val_acc": 0.22675737738609314,
+      "final_test_acc": 0.1972230076789856,
+      "final_train_loss": 0.0293643269687891,
+      "final_ce_loss": 0.0293643269687891,
+      "final_act_l2_loss": 0.0,
+      "final_val_loss": 5.096451282501221,
+      "final_test_loss": 5.2438883781433105,
+      "peak_weight_norm": 23.66831013837556,
+      "final_weight_norm": 23.489168608553392,
+      "max_post_grok_grad_norm": null,
+      "slingshot_count": null,
+      "min_post_grok_val_acc": null,
+      "total_steps": 200,
+      "elapsed_sec": 2.440741332000016,
+      "seed": 42,
+      "fourier_memorized_top5_energy_ratio_1d": 0.13827139726056492,
+      "fourier_memorized_gini_1d": 0.08169008271995315,
+      "fourier_memorized_top5_energy_ratio_2d": 0.0521026093074324,
+      "fourier_memorized_gini_2d": 0.7659782751198105,
+      "fourier_final_top5_energy_ratio_1d": 0.14424742836569016,
+      "fourier_final_gini_1d": 0.09355210747941811,
+      "fourier_final_top5_energy_ratio_2d": 0.059786549706077295,
+      "fourier_final_gini_2d": 0.7792206803498745
+    }
+  ]
+}
